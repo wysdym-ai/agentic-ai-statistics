@@ -1,0 +1,12 @@
+{
+  "cards": [
+    { "type": "og", "file": "og-card.png", "badge": "Updated December 2026" },
+    { "type": "cover", "file": "linkedin-52-stats-cover-1080.png", "badge": "December 2026 edition" },
+    { "type": "square", "file": "linkedin-stat-01-1080.png", "fig": "13%",
+      "desc": "of CIOs say their enterprise has realized significant or transformational value from AI.",
+      "src": "Gartner, October 2026" },
+    { "type": "square", "file": "linkedin-stat-02-1080.png", "fig": "21%",
+      "desc": "have agentic AI governance in place — while 71% expect to deploy agentic AI within 12 months.",
+      "src": "Gartner, October 2026" }
+  ]
+}
