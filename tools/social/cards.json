@@ -1,0 +1,21 @@
+{
+  "cards": [
+    { "type": "og", "file": "og-card.png", "badge": "Updated December 2026" },
+    { "type": "cover", "file": "linkedin-52-stats-cover-1080.png", "badge": "December 2026 edition" },
+    { "type": "square", "file": "linkedin-stat-01-incidents-1080.png", "fig": "95%",
+      "desc": "of organizations had at least one AI-agent-related incident in the past 12 months. Only 15% have circuit breakers to stop a runaway agent.",
+      "src": "Gartner, November 2026" },
+    { "type": "square", "file": "linkedin-stat-02-roi-foundations-1080.png", "fig": "4%",
+      "desc": "of customer service leaders hit the ROI they expected from AI. The ones who do invest 1.8x more in data and knowledge foundations than in the AI itself.",
+      "src": "Gartner, November 2026" },
+    { "type": "square", "file": "linkedin-stat-03-production-1080.png", "fig": "79%",
+      "desc": "of enterprises have AI agents in production. Only 20% use them broadly, and just 15% have tied AI investment to P&amp;L outcomes.",
+      "src": "Genpact, November 2026" },
+    { "type": "square", "file": "linkedin-stat-04-spend-1080.png", "fig": "$176.8B", "figsize": 150,
+      "desc": "a year in enterprise AI spend — 5.4x last year, and 2.5x what enterprises planned.",
+      "src": "Menlo Ventures, November 2026" },
+    { "type": "square", "file": "linkedin-stat-05-audit-trail-1080.png", "fig": "40%",
+      "desc": "of organizations cannot fully reconstruct what an AI agent did after it acted. 53% log agent activity under a human's identity.",
+      "src": "Palo Alto Networks, November 2026" }
+  ]
+}
