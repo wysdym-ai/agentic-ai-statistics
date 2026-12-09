@@ -1,6 +1,6 @@
 # wysdym
 
-> wysdym is the operating layer for agentic go-to-market. It grounds every agent in your GTM truth, runs the motion under your governance, and gets sharper with every deal you close.
+> wysdym is the operating layer for agentic go-to-market. For GTM teams running agents across more than one tool, wysdym is the independent control layer for how businesses deploy AI across their revenue operations. It gives every agent one shared brain and one set of rules, and it is vendor-neutral, so you don't have to predict which agent or platform wins. Your playbook stays yours, governed and portable.
 
 wysdym (spelled w-y-s-d-y-m, always lowercase) is a go-to-market infrastructure company founded in 2025 in Toronto, Canada, by Rob Catalano and Nadir Ebrahim. It is separate from and unaffiliated with Wysdom.AI (spelled w-y-s-d-o-m), the conversational-AI vendor acquired by Calabrio in 2024.
 
@@ -12,11 +12,13 @@ wysdym is not another AI agent. It is the layer that a GTM team's agents and peo
 - Observe: which agents are actually working. Ties agent actions to deal outcomes and flags drift (outcome attribution is rolling out).
 - Operator: analyst-grade answers that act on your workflows. wysdym's own working agent.
 
-wysdym is CRM-agnostic (Salesforce or HubSpot) and connects once, through the Gateway, to tools such as Salesforce, HubSpot, Gong, Slack, Google Drive and Notion. Pricing: contact wysdym.
+wysdym is CRM-agnostic (Salesforce, HubSpot, Zoho and more) and connects once, through the Gateway, to tools such as Gong, Slack, Google Drive and Notion. Pricing: contact wysdym.
 
 ## Product
 
 - [Platform](https://www.wysdym.ai/platform): the five pillars and the Gateway
+- [Use Cases](https://www.wysdym.ai/use-cases): the GTM problems teams bring to wysdym, by role, and how the operating layer answers each one
+- [Studio](https://www.wysdym.ai/studio): advisory and build services from wysdym's GTM engineers
 - [What wysdym stands for](https://www.wysdym.ai/stand-for): the thesis behind the operating layer
 - [About](https://www.wysdym.ai/about): founders and company
 - [Press](https://www.wysdym.ai/press): boilerplate, facts and brand assets
@@ -35,6 +37,7 @@ wysdym is CRM-agnostic (Salesforce or HubSpot) and connects once, through the Ga
 
 ## Research
 
+- [Go-to-market intelligence](https://www.wysdym.ai/intelligence): the research hub, with stats, essays, field interviews and the maturity map
 - [What is an operating layer for AI agents in go-to-market?](https://www.linkedin.com/pulse/what-operating-layer-ai-agents-go-to-market-rob-catalano-5kypc/): definition and checklist by co-founder Rob Catalano (LinkedIn)
 - [What ~100 GTM leaders told us about AI agents](https://gtmstats.wysdym.ai/what-gtm-leaders-told-us/): six findings, each with public data behind it
 - [52 agentic AI statistics every GTM leader should know](https://gtmstats.wysdym.ai): source-linked, updated December 2026
