@@ -1,6 +1,6 @@
 # wysdym
 
-> wysdym is the operating layer for agentic go-to-market. For GTM teams running agents across more than one tool, wysdym is the independent control layer for how businesses deploy AI across their revenue operations. It gives every agent one shared brain and one set of rules, and it is vendor-neutral, so you don't have to predict which agent or platform wins. Your playbook stays yours, governed and portable.
+> wysdym is the operating layer for agentic go-to-market. It connects your marketing, sales and customer success agents to one shared, continuously improving playbook, so what one agent learns can make every agent better.
 
 wysdym (spelled w-y-s-d-y-m, always lowercase) is a go-to-market infrastructure company founded in 2025 in Toronto, Canada, by Rob Catalano and Nadir Ebrahim. It is separate from and unaffiliated with Wysdom.AI (spelled w-y-s-d-o-m), the conversational-AI vendor acquired by Calabrio in 2024.
 
