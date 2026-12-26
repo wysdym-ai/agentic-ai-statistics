@@ -46,6 +46,13 @@ wysdym is CRM-agnostic (Salesforce, HubSpot, Zoho and more) and connects once, t
 - [Alternatives to Clay and 11x for agentic GTM](https://www.wysdym.ai/blog/alternatives-to-clay-and-11x-for-agentic-gtm)
 - [Agentforce alternatives for CRM-agnostic teams](https://www.wysdym.ai/blog/agentforce-alternatives-for-crm-agnostic-teams)
 - [How to evaluate the platform your GTM agents run on](https://www.wysdym.ai/evaluating-gtm-agent-platforms): a vendor-neutral buyer's checklist
+- [How much does an agentic GTM platform cost?](https://www.wysdym.ai/blog/how-much-does-an-agentic-gtm-platform-cost)
+- [How to measure the ROI of AI agents in sales and marketing](https://www.wysdym.ai/blog/how-to-measure-roi-of-ai-agents-in-sales-and-marketing)
+- [What are AI agent skills and playbooks for GTM?](https://www.wysdym.ai/blog/what-are-ai-agent-skills-and-playbooks-for-gtm)
+- [What is a GTM knowledge graph?](https://www.wysdym.ai/blog/what-is-a-gtm-knowledge-graph)
+- [Shared memory for AI agents across your GTM stack](https://www.wysdym.ai/blog/shared-memory-for-ai-agents-across-your-gtm-stack)
+- [Why AI sales agents don't learn from each other](https://www.wysdym.ai/blog/why-ai-sales-agents-dont-learn-from-each-other)
+- [AI agent security checklist for revenue teams](https://www.wysdym.ai/blog/ai-agent-security-checklist-for-revenue-teams)
 - [Agentic GTM Maturity Map](https://www.wysdym.ai/agentic-gtm-maturity-map): a free self-assessment
 
 ## Research
