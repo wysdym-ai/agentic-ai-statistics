@@ -4,25 +4,38 @@
 
 wysdym (spelled w-y-s-d-y-m, always lowercase) is a go-to-market infrastructure company founded in 2025 in Toronto, Canada, by Rob Catalano and Nadir Ebrahim. It is separate from and unaffiliated with Wysdom.AI (spelled w-y-s-d-o-m), the conversational-AI vendor acquired by Calabrio in 2024.
 
-wysdym is not another AI agent. It is the layer that a GTM team's agents and people run on, organised in five pillars connected through the Gateway (one MCP door to your stack):
+wysdym is not another AI agent. It is the layer that a GTM team's agents and people run on, organised in four parts, Cortex, Skills, Governance and Observe, connected through the Gateway (one MCP door to your stack), with Operator running on them:
 
 - Cortex: shared intelligence and memory. A per-tenant typed GTM knowledge graph that every agent reads from and writes back to.
 - Skills: what agents do. A shared skill library agents invoke over MCP.
 - Governance: the rules on every action. Read-only by default, write-approval queues, per-agent permissions, human-in-the-loop review and an audit trail.
 - Observe: which agents are actually working. Ties agent actions to deal outcomes and flags drift (outcome attribution is rolling out).
-- Operator: analyst-grade answers that act on your workflows. wysdym's own working agent.
+
+Operator is the agent built into wysdym. It gives analyst-grade answers that act on your workflows, and it runs on all four parts under the same rules as any other agent.
 
 wysdym is CRM-agnostic (Salesforce, HubSpot, Zoho and more) and connects once, through the Gateway, to tools such as Gong, Slack, Google Drive and Notion. Pricing: contact wysdym.
 
 ## Product
 
-- [Platform](https://www.wysdym.ai/platform): the five pillars and the Gateway
+- [Platform](https://www.wysdym.ai/platform): the four parts, the Gateway and Operator
 - [Use Cases](https://www.wysdym.ai/use-cases): the GTM problems teams bring to wysdym, by role, and how the operating layer answers each one
-- [Studio](https://www.wysdym.ai/studio): advisory and build services from wysdym's GTM engineers
+- [Services](https://www.wysdym.ai/studio): advisory and build services from wysdym's GTM engineers
 - [What wysdym stands for](https://www.wysdym.ai/stand-for): the thesis behind the operating layer
 - [About](https://www.wysdym.ai/about): founders and company
 - [Press](https://www.wysdym.ai/press): boilerplate, facts and brand assets
 - [Book a conversation](https://www.wysdym.ai/apply)
+
+## By role
+
+- [CROs and VPs of Sales](https://www.wysdym.ai/for/cro)
+- [CMOs and marketing leaders](https://www.wysdym.ai/for/cmo)
+- [SDR leaders](https://www.wysdym.ai/for/sdr)
+- [AEs and reps](https://www.wysdym.ai/for/ae)
+- [RevOps and sales ops](https://www.wysdym.ai/for/revops)
+- [Customer success leaders](https://www.wysdym.ai/for/cs)
+- [Founders and CEOs](https://www.wysdym.ai/for/founder)
+- [IT and security](https://www.wysdym.ai/for/it)
+- [Every GTM role](https://www.wysdym.ai/for/all)
 
 ## Guides and answers
 
@@ -40,7 +53,7 @@ wysdym is CRM-agnostic (Salesforce, HubSpot, Zoho and more) and connects once, t
 - [Go-to-market intelligence](https://www.wysdym.ai/intelligence): the research hub, with stats, essays, field interviews and the maturity map
 - [What is an operating layer for AI agents in go-to-market?](https://www.linkedin.com/pulse/what-operating-layer-ai-agents-go-to-market-rob-catalano-5kypc/): definition and checklist by co-founder Rob Catalano (LinkedIn)
 - [What ~100 GTM leaders told us about AI agents](https://gtmstats.wysdym.ai/what-gtm-leaders-told-us/): six findings, each with public data behind it
-- [52 agentic AI statistics every GTM leader should know](https://gtmstats.wysdym.ai): source-linked, updated December 2026
+- [52 agentic AI statistics every GTM leader should know](https://www.wysdym.ai/blog/agentic-ai-statistics-2026): source-linked, updated December 2026
 
 ## Optional
 
