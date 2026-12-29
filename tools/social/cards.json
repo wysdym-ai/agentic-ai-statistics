@@ -1,0 +1,9 @@
+{
+  "cards": [
+    { "type": "og", "file": "og-card.png", "badge": "Updated December 2026" },
+    { "type": "cover", "file": "linkedin-52-stats-cover-1080.png", "badge": "December 2026 edition" },
+    { "type": "square", "file": "social-stat-01-1080.png", "fig": "14%",
+      "desc": "of teams ship AI agents with full security and IT approval.",
+      "src": "Gravitee, State of AI Agent Security 2026" }
+  ]
+}
