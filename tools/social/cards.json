@@ -1,0 +1,46 @@
+{
+  "cards": [
+    {
+      "type": "og",
+      "file": "og-card.png",
+      "badge": "Updated January 2027"
+    },
+    {
+      "type": "cover",
+      "file": "linkedin-52-stats-cover-1080.png",
+      "badge": "January 2027 edition"
+    },
+    {
+      "type": "square",
+      "file": "social-stat-01-1080.png",
+      "fig": "95%",
+      "desc": "of organizations had at least one AI agent incident in the past year. Only 15% have automatic circuit breakers.",
+      "src": "Gartner, November 2026",
+      "kicker": "52 agentic AI statistics · January 2027"
+    },
+    {
+      "type": "square",
+      "file": "social-stat-02-1080.png",
+      "fig": "79%",
+      "desc": "of enterprises have AI agents in production. Only 15% have fully tied AI investment to P&L outcomes.",
+      "src": "Genpact, Autonomy in Practice, November 2026",
+      "kicker": "52 agentic AI statistics · January 2027"
+    },
+    {
+      "type": "square",
+      "file": "social-stat-03-1080.png",
+      "fig": "12%",
+      "desc": "of agent teams are very confident they'd catch a quality regression in production. 87% run evals.",
+      "src": "LangChain, 2027 State of Agent Engineering",
+      "kicker": "52 agentic AI statistics · January 2027"
+    },
+    {
+      "type": "square",
+      "file": "social-stat-04-1080.png",
+      "fig": "4%",
+      "desc": "of customer service leaders have achieved the ROI they expected from AI.",
+      "src": "Gartner, November 2026",
+      "kicker": "52 agentic AI statistics · January 2027"
+    }
+  ]
+}
