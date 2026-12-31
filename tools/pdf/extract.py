@@ -10,7 +10,8 @@ m = re.search(r'data-framer-name="Article Column">\s*<div[^>]*data-framer-compon
 if not m:
     sys.exit("article body not found: the post markup changed")
 body = re.sub(r"<!--.*?-->", "", m.group(1), flags=re.S)
-body = re.sub(r'\s(?:dir|target|rel|data-[a-z-]+)(?:="[^"]*")?', "", body)
+body = re.sub(r'\s(?:dir|target|rel|data-[a-z-]+)="[^"]*"', "", body)
+body = re.sub(r'(<[a-z0-9]+\b[^>]*?)\s(?:rel|dir|target)(?=[\s>])', r'\1', body)
 blocks = []
 for t, inner in re.findall(r"<(h2|h3|p|ul)\b[^>]*>(.*?)</\1>", body, re.S):
     if t == "ul":
